@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E90FF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0" />
+    </radialGradient>
+    
+    <!-- Body Metallic Gradient -->
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="30%" stop-color="#0f172a" />
+      <stop offset="70%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <!-- Chrome Details -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="50%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <!-- Neon Screen Gradient -->
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <!-- Blue Neon Glow Filter -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow behind the product -->
+  <circle cx="250" cy="300" r="220" fill="url(#bgGlow)" />
+
+  <!-- Outer Hose Attachment -->
+  <path d="M 250,50 L 250,20 C 250,20 220,10 180,30 C 140,50 120,100 120,150 L 120,200" stroke="#0f172a" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M 250,50 L 250,20 C 250,20 220,10 180,30 C 140,50 120,100 120,150 L 120,200" stroke="#1E90FF" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6" fill="none" />
+
+  <!-- Main Inflator Body -->
+  <rect x="150" y="100" width="200" height="420" rx="30" fill="url(#bodyGrad)" stroke="#1e293b" stroke-width="4" />
+  
+  <!-- Carbon Fiber Accent Grids (Left & Right Sides) -->
+  <path d="M 160,130 L 160,490 M 170,140 L 170,480 M 340,130 L 340,490 M 330,140 L 330,480" stroke="rgba(255,255,255,0.03)" stroke-width="4" stroke-dasharray="2 2" />
+
+  <!-- Premium Top Ring (Metallic Head) -->
+  <rect x="170" y="80" width="160" height="20" rx="6" fill="url(#chromeGrad)" />
+  <rect x="235" y="50" width="30" height="30" rx="4" fill="url(#chromeGrad)" />
+
+  <!-- Glowing Digital Screen -->
+  <rect x="175" y="140" width="150" height="150" rx="15" fill="url(#screenGrad)" stroke="#1E90FF" stroke-width="2" filter="url(#neonGlow)" />
+  
+  <!-- Grid overlay on screen for tech look -->
+  <rect x="175" y="140" width="150" height="150" rx="15" fill="none" stroke="rgba(30, 144, 255, 0.05)" stroke-width="1" />
+
+  <!-- Screen Content -->
+  <!-- Target pressure text -->
+  <text x="250" y="175" fill="#8F9CAE" font-family="'Cairo', sans-serif" font-size="12" font-weight="600" text-anchor="middle">الضغط المطلوب</text>
+  
+  <!-- Target value -->
+  <text x="250" y="235" fill="#ffffff" font-family="'Cairo', sans-serif" font-size="48" font-weight="800" text-anchor="middle" filter="url(#neonGlow)">2.50</text>
+  
+  <!-- Unit -->
+  <text x="250" y="270" fill="#1E90FF" font-family="'Cairo', sans-serif" font-size="14" font-weight="700" text-anchor="middle" filter="url(#neonGlow)">BAR / PSI</text>
+
+  <!-- Status indicator (Battery & Modes) -->
+  <rect x="195" y="152" width="20" height="10" rx="2" fill="none" stroke="#1E90FF" stroke-width="1.5" />
+  <rect x="197" y="154" width="12" height="6" fill="#1E90FF" />
+  <circle cx="300" cy="157" r="4" fill="#22c55e" />
+
+  <!-- Control Buttons Area (Circular Keypad) -->
+  <circle cx="250" cy="390" r="60" fill="#0f172a" stroke="rgba(255,255,255,0.05)" stroke-width="2" />
+  <circle cx="250" cy="390" r="22" fill="url(#chromeGrad)" /> <!-- Center Power Button -->
+  
+  <!-- Power icon in center -->
+  <path d="M 250,382 L 250,390 M 244,386 A 8,8 0 1,0 256,386" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" />
+
+  <!-- Directional Buttons (+ / - / U / Lighting) -->
+  <!-- Plus (+) button -->
+  <path d="M 250,342 L 250,352 M 245,347 L 255,347" stroke="#8F9CAE" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Minus (-) button -->
+  <path d="M 245,433 L 255,433" stroke="#8F9CAE" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Left (Cycle Units) button -->
+  <text x="203" y="395" fill="#8F9CAE" font-family="'Cairo', sans-serif" font-size="14" font-weight="700">U</text>
+  <!-- Right (Light) button -->
+  <path d="M 292,390 L 298,390 M 295,387 L 295,393 M 291,393 L 294,390 L 291,387" stroke="#8F9CAE" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+  <!-- Bottom Vent Grills & Logo -->
+  <text x="250" y="475" fill="rgba(255,255,255,0.15)" font-family="'Cairo', sans-serif" font-size="10" font-weight="700" letter-spacing="3" text-anchor="middle">SMART INFLATOR</text>
+  
+  <rect x="180" y="490" width="140" height="4" rx="2" fill="rgba(255,255,255,0.05)" />
+  <rect x="190" y="498" width="120" height="4" rx="2" fill="rgba(255,255,255,0.05)" />
+  <rect x="200" y="506" width="100" height="4" rx="2" fill="rgba(255,255,255,0.05)" />
+
+  <!-- Decorative reflection highlight -->
+  <path d="M 155,120 Q 200,105 250,110" stroke="rgba(255,255,255,0.1)" stroke-width="2" stroke-linecap="round" fill="none" />
+</svg>

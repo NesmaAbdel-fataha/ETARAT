@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="ctaBgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E90FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Chrome/Metallic Gradient -->
+    <linearGradient id="ctaMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <!-- Blue Neon Glow Filter -->
+    <filter id="ctaNeon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ambient blue neon background glow -->
+  <circle cx="250" cy="250" r="200" fill="url(#ctaBgGlow)" />
+
+  <!-- Car Tire (Behind on the right) -->
+  <g transform="translate(140, 60)" opacity="0.6">
+    <!-- Tire Outline -->
+    <circle cx="160" cy="160" r="150" fill="#090d16" stroke="#1e293b" stroke-width="4" />
+    <circle cx="160" cy="160" r="140" stroke="#05070C" stroke-width="5" stroke-dasharray="8 6" fill="none" />
+    <!-- Rim Lip -->
+    <circle cx="160" cy="160" r="110" stroke="#475569" stroke-width="2" fill="#0f172a" />
+    <circle cx="160" cy="160" r="105" stroke="#1E90FF" stroke-width="1.5" stroke-opacity="0.4" fill="none" filter="url(#ctaNeon)" />
+    <!-- Spokes -->
+    <g transform="translate(160, 160)">
+      <line x1="0" y1="0" x2="0" y2="-100" stroke="#334155" stroke-width="8" />
+      <line x1="0" y1="0" x2="95" y2="30" stroke="#334155" stroke-width="8" />
+      <line x1="0" y1="0" x2="58" y2="80" stroke="#334155" stroke-width="8" />
+      <line x1="0" y1="0" x2="-58" y2="80" stroke="#334155" stroke-width="8" />
+      <line x1="0" y1="0" x2="-95" y2="30" stroke="#334155" stroke-width="8" />
+    </g>
+    <circle cx="160" cy="160" r="30" fill="#05070C" stroke="#334155" stroke-width="2" />
+  </g>
+
+  <!-- Premium Carrying Velvet Pouch (On the Left) -->
+  <g transform="translate(40, 180)">
+    <!-- Bag Body -->
+    <path d="M 20,40 L 140,20 C 150,20 160,30 160,40 L 160,200 C 160,215 145,230 130,230 L 30,230 C 15,230 0,215 0,200 L 0,60 C 0,50 10,40 20,40 Z" fill="#0a0f1d" stroke="#1e293b" stroke-width="2" />
+    <!-- Drawstring Cord -->
+    <path d="M 25,40 C 25,20 135,20 135,40" stroke="#1E90FF" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#ctaNeon)" />
+    <circle cx="135" cy="40" r="4" fill="#ffffff" />
+    <circle cx="25" cy="40" r="4" fill="#ffffff" />
+    <text x="80" y="120" fill="rgba(255,255,255,0.15)" font-family="'Cairo', sans-serif" font-size="10" font-weight="700" letter-spacing="3" text-anchor="middle">PREMIUM</text>
+  </g>
+
+  <!-- Smart Tire Inflator (Front and Center) -->
+  <g transform="translate(180, 150)">
+    <!-- Hose -->
+    <path d="M 75,50 C 75,20 50,0 20,15 C -10,30 -20,70 -20,100" stroke="#020617" stroke-width="10" fill="none" />
+    <path d="M 75,50 C 75,20 50,0 20,15 C -10,30 -20,70 -20,100" stroke="#1E90FF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4" fill="none" />
+
+    <!-- Inflator Body -->
+    <rect x="0" y="40" width="130" height="270" rx="20" fill="url(#ctaMetal)" stroke="#334155" stroke-width="3" />
+    
+    <!-- Chrome Head Ring -->
+    <rect x="15" y="25" width="100" height="15" rx="4" fill="#64748b" />
+    
+    <!-- Glowing Screen -->
+    <rect x="15" y="70" width="100" height="90" rx="10" fill="#020617" stroke="#1E90FF" stroke-width="1.5" filter="url(#ctaNeon)" />
+    
+    <!-- Screen values -->
+    <text x="65" y="115" fill="#ffffff" font-family="'Cairo', sans-serif" font-size="30" font-weight="800" text-anchor="middle" filter="url(#ctaNeon)">2.50</text>
+    <text x="65" y="140" fill="#1E90FF" font-family="'Cairo', sans-serif" font-size="10" font-weight="700" text-anchor="middle">BAR</text>
+
+    <!-- Keypad area -->
+    <circle cx="65" cy="220" r="40" fill="#0f172a" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" />
+    <circle cx="65" cy="220" r="14" fill="#334155" />
+    
+    <!-- Directon indicators -->
+    <circle cx="65" cy="195" r="3" fill="#8F9CAE" />
+    <circle cx="65" cy="245" r="3" fill="#8F9CAE" />
+    <circle cx="40" cy="220" r="3" fill="#8F9CAE" />
+    <circle cx="90" cy="220" r="3" fill="#8F9CAE" />
+  </g>
+
+  <!-- Ground Shadow/Reflection -->
+  <ellipse cx="250" cy="450" rx="180" ry="15" fill="#020617" opacity="0.8" />
+  <ellipse cx="250" cy="450" rx="120" ry="8" fill="#1E90FF" opacity="0.2" filter="url(#ctaNeon)" />
+</svg>

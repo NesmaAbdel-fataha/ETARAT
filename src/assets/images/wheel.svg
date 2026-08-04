@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="wheelGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E90FF" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#05070C" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Metallic Rim Gradients -->
+    <linearGradient id="metalDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <linearGradient id="metalLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="50%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+
+    <!-- Tire Gradient -->
+    <radialGradient id="tireGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#090d16" />
+      <stop offset="90%" stop-color="#0f172a" />
+      <stop offset="98%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+  </defs>
+
+  <!-- Blue Glow behind wheel -->
+  <circle cx="300" cy="300" r="280" fill="url(#wheelGlow)" />
+
+  <!-- Outer Tire -->
+  <circle cx="300" cy="300" r="240" fill="url(#tireGrad)" stroke="#1e293b" stroke-width="4" />
+  
+  <!-- Tire Tread Grooves -->
+  <circle cx="300" cy="300" r="230" stroke="#05070C" stroke-width="6" stroke-dasharray="10 8" fill="none" opacity="0.4" />
+  <circle cx="300" cy="300" r="220" stroke="#05070C" stroke-width="3" stroke-dasharray="8 6" fill="none" opacity="0.3" />
+  <circle cx="300" cy="300" r="210" stroke="#000000" stroke-width="4" fill="none" />
+
+  <!-- Outer Rim Lip -->
+  <circle cx="300" cy="300" r="185" fill="url(#metalDark)" stroke="#475569" stroke-width="3" />
+  <circle cx="300" cy="300" r="180" stroke="#1E90FF" stroke-width="1.5" stroke-opacity="0.7" fill="none" />
+  <circle cx="300" cy="300" r="172" stroke="rgba(255, 255, 255, 0.08)" stroke-width="2" fill="none" />
+
+  <!-- Brake Rotor / Disc behind spokes -->
+  <circle cx="300" cy="300" r="125" fill="#1e293b" opacity="0.3" stroke="#475569" stroke-width="1" stroke-dasharray="2 4" />
+  
+  <!-- Brake Caliper (Electric Blue Accent) -->
+  <path d="M 390,210 A 130,130 0 0,0 350,170 L 375,145 A 160,160 0 0,1 425,195 Z" fill="#1E90FF" opacity="0.9" />
+  <text x="395" y="172" fill="#ffffff" font-family="'Cairo', sans-serif" font-size="8" font-weight="800" transform="rotate(38 395 172)">PERFORMANCE</text>
+
+  <!-- Rim Spokes (5-Double Spoke Design) -->
+  <!-- We define a spoke pattern and repeat it -->
+  <g id="spokes" transform="translate(300, 300)">
+    <!-- Spoke 1 Pair -->
+    <g transform="rotate(0)">
+      <path d="M -12,-30 L -25,-170 L -10,-170 L -2,-30 Z" fill="url(#metalLight)" />
+      <path d="M 12,-30 L 25,-170 L 10,-170 L 2,-30 Z" fill="url(#metalDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    </g>
+    <!-- Spoke 2 Pair -->
+    <g transform="rotate(72)">
+      <path d="M -12,-30 L -25,-170 L -10,-170 L -2,-30 Z" fill="url(#metalLight)" />
+      <path d="M 12,-30 L 25,-170 L 10,-170 L 2,-30 Z" fill="url(#metalDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    </g>
+    <!-- Spoke 3 Pair -->
+    <g transform="rotate(144)">
+      <path d="M -12,-30 L -25,-170 L -10,-170 L -2,-30 Z" fill="url(#metalLight)" />
+      <path d="M 12,-30 L 25,-170 L 10,-170 L 2,-30 Z" fill="url(#metalDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    </g>
+    <!-- Spoke 4 Pair -->
+    <g transform="rotate(216)">
+      <path d="M -12,-30 L -25,-170 L -10,-170 L -2,-30 Z" fill="url(#metalLight)" />
+      <path d="M 12,-30 L 25,-170 L 10,-170 L 2,-30 Z" fill="url(#metalDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    </g>
+    <!-- Spoke 5 Pair -->
+    <g transform="rotate(288)">
+      <path d="M -12,-30 L -25,-170 L -10,-170 L -2,-30 Z" fill="url(#metalLight)" />
+      <path d="M 12,-30 L 25,-170 L 10,-170 L 2,-30 Z" fill="url(#metalDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- Rim Center Hub -->
+  <circle cx="300" cy="300" r="45" fill="url(#metalDark)" stroke="#475569" stroke-width="3" />
+  <circle cx="300" cy="300" r="35" fill="#0f172a" />
+  <circle cx="300" cy="300" r="15" fill="url(#metalLight)" />
+  
+  <!-- Lug Nuts -->
+  <g transform="translate(300, 300)">
+    <circle cx="0" cy="-25" r="5" fill="#64748b" stroke="#334155" stroke-width="1" />
+    <circle cx="24" cy="-8" r="5" fill="#64748b" stroke="#334155" stroke-width="1" />
+    <circle cx="15" cy="20" r="5" fill="#64748b" stroke="#334155" stroke-width="1" />
+    <circle cx="-15" cy="20" r="5" fill="#64748b" stroke="#334155" stroke-width="1" />
+    <circle cx="-24" cy="-8" r="5" fill="#64748b" stroke="#334155" stroke-width="1" />
+  </g>
+  
+  <!-- Inner Rim highlights for depth -->
+  <circle cx="300" cy="300" r="168" stroke="rgba(30, 144, 255, 0.15)" stroke-width="4" fill="none" />
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Background Glow -->
+    <radialGradient id="accGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E90FF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#05070C" stop-opacity="0" />
+    </radialGradient>
+    
+    <!-- Metallic Material -->
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="50%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <!-- Brass Material -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+
+    <!-- Bag/Fabric Gradient -->
+    <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="250" cy="200" r="180" fill="url(#accGlow)" />
+
+  <!-- Premium Storage Bag -->
+  <g transform="translate(40, 60)">
+    <!-- Bag Body -->
+    <path d="M 20,60 L 160,40 C 170,40 180,50 180,60 L 180,240 C 180,260 160,280 140,280 L 40,280 C 20,280 0,260 0,240 L 0,80 C 0,70 10,60 20,60 Z" fill="url(#bagGrad)" stroke="#334155" stroke-width="2" />
+    <!-- Drawstring/Strap -->
+    <path d="M 30,60 C 30,30 150,30 150,60" stroke="#1E90FF" stroke-width="6" fill="none" stroke-linecap="round" />
+    <!-- Velvet text / Brand logo on bag -->
+    <rect x="50" y="140" width="80" height="40" rx="6" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <text x="90" y="160" fill="rgba(255,255,255,0.2)" font-family="'Cairo', sans-serif" font-size="10" font-weight="700" letter-spacing="2" text-anchor="middle">SAFE GO</text>
+    <path d="M 80,172 L 100,172" stroke="#1E90FF" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Flexible Inflation Hose -->
+  <g transform="translate(250, 60)">
+    <!-- Main Braided Hose -->
+    <path d="M 20,20 C 80,20 180,60 160,180 C 140,300 20,240 50,140" stroke="#0f172a" stroke-width="14" fill="none" stroke-linecap="round" />
+    <path d="M 20,20 C 80,20 180,60 160,180 C 140,300 20,240 50,140" stroke="#1e293b" stroke-width="12" fill="none" stroke-linecap="round" />
+    <path d="M 20,20 C 80,20 180,60 160,180 C 140,300 20,240 50,140" stroke="rgba(30,144,255,0.3)" stroke-width="2" stroke-dasharray="6 4" fill="none" stroke-linecap="round" />
+
+    <!-- Valve Connectors (Brass/Chrome) -->
+    <!-- Head 1 -->
+    <rect x="5" y="10" width="30" height="20" rx="3" fill="url(#metalGrad)" transform="rotate(-15 20 20)" />
+    <!-- Head 2 -->
+    <rect x="35" y="130" width="30" height="18" rx="2" fill="url(#brassGrad)" transform="rotate(30 50 140)" />
+  </g>
+
+  <!-- Accessory Nozzles Grid (Bottom Right) -->
+  <g transform="translate(260, 240)">
+    <!-- Brass Presta Valve Adapter -->
+    <g transform="translate(20, 20)">
+      <path d="M 5,40 L 15,40 L 15,10 L 12,5 L 8,5 L 5,10 Z" fill="url(#brassGrad)" stroke="#78350f" stroke-width="1" />
+      <circle cx="10" cy="20" r="3" fill="none" stroke="#f59e0b" stroke-width="1" />
+      <text x="10" y="55" fill="#8F9CAE" font-family="'Cairo', sans-serif" font-size="10" font-weight="600" text-anchor="middle">محول دراجة</text>
+    </g>
+
+    <!-- Plastic Balloon Nozzle -->
+    <g transform="translate(100, 20)">
+      <path d="M 2,40 L 18,40 L 13,5 L 7,5 Z" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+      <circle cx="10" cy="12" r="2" fill="#1E90FF" />
+      <text x="10" y="55" fill="#8F9CAE" font-family="'Cairo', sans-serif" font-size="10" font-weight="600" text-anchor="middle">بالونات</text>
+    </g>
+
+    <!-- Ball Needle (Sports Balls) -->
+    <g transform="translate(170, 20)">
+      <rect x="7" y="25" width="6" height="15" rx="1" fill="url(#metalGrad)" />
+      <line x1="10" y1="25" x2="10" y2="2" stroke="url(#metalGrad)" stroke-width="3" stroke-linecap="round" />
+      <!-- Side needle air outlet -->
+      <circle cx="10" cy="10" r="1" fill="#000" />
+      <text x="10" y="55" fill="#8F9CAE" font-family="'Cairo', sans-serif" font-size="10" font-weight="600" text-anchor="middle">إبرة كرات</text>
+    </g>
+  </g>
+</svg>
